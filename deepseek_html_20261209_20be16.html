@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LKPD Digital - Hukum Ohm & Sinektik</title>
+    <style>
+        :root {
+            --primary-color: #2b6cb0;
+            --secondary-color: #4299e1;
+            --bg-color: #f7fafc;
+            --text-color: #2d3748;
+            --border-color: #cbd5e0;
+            --box-bg: #ffffff;
+            --highlight: #ebf8ff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--box-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 6px solid var(--primary-color);
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            font-size: 1.1rem;
+            font-weight: normal;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 30px;
+            color: #4a5568;
+        }
+
+        .identity {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px dashed var(--border-color);
+        }
+
+        .identity-group {
+            flex: 1;
+        }
+
+        .identity-group label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+        }
+
+        .identity-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-family: inherit;
+        }
+
+        .section-title {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .syntax-badge {
+            background-color: #fbd38d;
+            color: #744210;
+            font-size: 0.8rem;
+            font-weight: bold;
+            padding: 3px 8px;
+            border-radius: 12px;
+            margin-left: auto;
+        }
+
+        .question-box {
+            background-color: var(--highlight);
+            padding: 15px;
+            border-left: 4px solid var(--secondary-color);
+            border-radius: 0 6px 6px 0;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            resize: vertical;
+            min-height: 100px;
+            font-family: inherit;
+            box-sizing: border-box;
+            font-size: 0.95rem;
+        }
+
+        textarea:focus, input:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+        }
+
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #edf2f7;
+            font-weight: bold;
+        }
+
+        td input {
+            width: 100%;
+            border: none;
+            background: transparent;
+            padding: 5px;
+            font-family: inherit;
+        }
+        
+        td input:focus {
+            background: var(--highlight);
+            border-radius: 4px;
+        }
+
+        .btn-print {
+            display: block;
+            width: 200px;
+            margin: 40px auto 20px;
+            padding: 12px;
+            background-color: #38a169;
+            color: white;
+            text-align: center;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .btn-print:hover {
+            background-color: #2f855a;
+        }
+
+        @media (max-width: 600px) {
+            .identity {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>LKPD Digital: Hukum Ohm & Listrik Dinamis</h1>
+    <h2>Model Pembelajaran Synectics (William J.J. Gordon)</h2>
+
+    <div class="identity">
+        <div class="identity-group">
+            <label>Nama Lengkap</label>
+            <input type="text" placeholder="Masukkan nama Anda">
+        </div>
+        <div class="identity-group">
+            <label>Kelas</label>
+            <input type="text" placeholder="XI MIPA / F...">
+        </div>
+        <div class="identity-group">
+            <label>Kelompok</label>
+            <input type="text" placeholder="Kelompok...">
+        </div>
+    </div>
+
+    <!-- Sintaks 1 -->
+    <div class="section-title">
+        Bagian A: Deskripsi Kondisi Saat Ini
+        <span class="syntax-badge">Sintaks 1</span>
+    </div>
+    <div class="question-box">
+        <strong>Amati demonstrasi guru!</strong> Terdapat dua lampu LED dengan baterai yang sama. Lampu 1 menggunakan kabel pendek-tebal, Lampu 2 menggunakan kabel panjang-tipis.
+    </div>
+    <label><strong>A.1. Hasil Pengamatan:</strong></label>
+    <textarea placeholder="Tuliskan apa yang Anda amati dari nyala kedua lampu tersebut..."></textarea>
+    <br><br>
+    <label><strong>A.2. Pertanyaan Ilmiah:</strong></label>
+    <textarea placeholder="Mengapa hal tersebut bisa terjadi padahal sumber baterainya sama?"></textarea>
+
+    <!-- Sintaks 1 (Lanjutan) -->
+    <div class="section-title">
+        Bagian B: Identifikasi Pemahaman Awal
+        <span class="syntax-badge">Sintaks 1</span>
+    </div>
+    <div class="question-box">
+        Diskusikan bersama kelompok Anda mengenai sifat elektron bebas, sumber tegangan, dan faktor yang menghambat aliran listrik.
+    </div>
+    <label><strong>B.1. Pemahaman Awal Kelompok:</strong></label>
+    <textarea placeholder="Tuliskan hasil diskusi awal kelompok Anda di sini..."></textarea>
+
+    <!-- Sintaks 2 -->
+    <div class="section-title">
+        Bagian C: Analogi Langsung (Direct Analogy)
+        <span class="syntax-badge">Sintaks 2</span>
+    </div>
+    <div class="question-box">
+        <strong>Curah Gagasan:</strong> Benda atau peristiwa apa di luar fisika yang mirip dengan pergerakan elektron di dalam kawat berhambatan? (Misal: aliran air di pipa, kendaraan di jalan tol).
+    </div>
+    <label><strong>C.1. Analogi yang Dipilih Kelompok:</strong></label>
+    <input type="text" style="width: 100%; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; margin-bottom: 15px;" placeholder="Contoh: Kendaraan di jalan tol yang menyempit">
+    
+    <label><strong>C.2. Pemetaan Variabel Fisika ke Sistem Analogi:</strong></label>
+    <table>
+        <thead>
+            <tr>
+                <th>Variabel Fisika</th>
+                <th>Simbol</th>
+                <th>Padanan dalam Analogi Kelompok</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Tegangan / Beda Potensial</td>
+                <td>V</td>
+                <td><input type="text" placeholder="Contoh: Dorongan mesin kendaraan"></td>
+            </tr>
+            <tr>
+                <td>Kuat Arus Listrik</td>
+                <td>I</td>
+                <td><input type="text" placeholder="Contoh: Jumlah kendaraan yang lewat"></td>
+            </tr>
+            <tr>
+                <td>Hambatan Listrik</td>
+                <td>R</td>
+                <td><input type="text" placeholder="Contoh: Penyempitan jalan"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Sintaks 3 -->
+    <div class="section-title">
+        Bagian D: Analogi Personal (Personal Analogy)
+        <span class="syntax-badge">Sintaks 3</span>
+    </div>
+    <div class="question-box">
+        Pejamkan mata sejenak. Bayangkan Anda adalah sebuah <strong>elektron tunggal</strong> yang bergerak melewati kawat tembaga yang sempit dan panas. Bagaimana perasaanmu?
+    </div>
+    <label><strong>D.1. Catatan Harian "Si Elektron":</strong></label>
+    <textarea placeholder="Tuliskan sensasi fisis dari sudut pandang orang pertama (misal: 'Aku merasa terdorong sangat kuat saat tegangan diperbesar...')" style="min-height: 120px;"></textarea>
+
+    <!-- Sintaks 4 -->
+    <div class="section-title">
+        Bagian E: Konflik Padat (Compressed Conflict)
+        <span class="syntax-badge">Sintaks 4</span>
+    </div>
+    <div class="question-box">
+        Rancanglah sebuah frasa dua kata (paradoks) yang saling bertentangan namun menggambarkan hakikat aliran listrik.
+    </div>
+    <label><strong>E.1. Frasa Paradoks Kelompok:</strong></label>
+    <input type="text" style="width: 100%; padding: 10px; border: 1px solid #cbd5e0; border-radius: 6px; margin-bottom: 15px;" placeholder="Contoh: 'Dorongan yang Tertahan' atau 'Aliran Penuh Tumbukan'">
+    <label><strong>E.2. Analisis Makna:</strong></label>
+    <textarea placeholder="Mengapa dua sifat yang bertolak belakang tersebut justru menghasilkan kesetimbangan laju arus (I = V/R)?"></textarea>
+
+    <!-- Sintaks 5 -->
+    <div class="section-title">
+        Bagian F: Analogi Langsung Baru
+        <span class="syntax-badge">Sintaks 5</span>
+    </div>
+    <div class="question-box">
+        Berdasarkan konflik padat di Bagian E, ciptakan analogi baru untuk memecahkan masalah efisiensi aliran listrik.
+    </div>
+    <label><strong>F.1. Ide Solusi Rekayasa Rangkaian:</strong></label>
+    <textarea placeholder="Bagaimana cara memperbesar arus listrik tanpa merusak komponen? (Misal: memperbesar luas penampang kawat, atau menaikkan tegangan)"></textarea>
+    <br><br>
+    <label><strong>F.2. Hasil Uji Coba Kit Rangkaian:</strong></label>
+    <textarea placeholder="Apa yang terjadi pada nyala LED saat kabel panjang-tipis diganti dengan kabel pendek-tebal?"></textarea>
+
+    <!-- Sintaks 6 -->
+    <div class="section-title">
+        Bagian G: Pemeriksaan Ulang Tugas Awal
+        <span class="syntax-badge">Sintaks 6</span>
+    </div>
+    <div class="question-box">
+        <strong>Studi Kasus:</strong> Sebuah lampu LED dihubungkan dengan baterai 12 Volt. Jika hambatan pada kabel dan lampu tersebut adalah 4 Ohm, hitunglah berapa kuat arus listrik yang mengalir!
+    </div>
+    <label><strong>G.1. Penyelesaian (Tuliskan Diketahui, Ditanya, dan Rumus):</strong></label>
+    <textarea placeholder="Diketahui: V = ...&#10;R = ...&#10;Ditanya: I = ...?&#10;&#10;Jawab:&#10;I = V / R = ..." style="min-height: 150px;"></textarea>
+    <br><br>
+    <label><strong>G.2. Kesimpulan & Batasan Analogi:</strong></label>
+    <textarea placeholder="Tuliskan kesimpulan kelompok Anda. Pastikan untuk menuliskan batasan analogi agar tidak menimbulkan miskonsepsi (misal: kecepatan hanyut elektron sangat lambat, tidak secepat kendaraan)."></textarea>
+
+    <button class="btn-print" onclick="window.print()">🖨️ Cetak / Simpan PDF</button>
+</div>
+
+</body>
+</html>
